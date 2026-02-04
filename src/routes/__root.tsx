@@ -20,7 +20,11 @@ export const Route = createRootRoute({
         content: 'width=device-width, initial-scale=1',
       },
       {
-        title: 'TanStack Chat Starter',
+        title: 'Bravo Marketing - Strategy-Driven Digital Marketing Agency',
+      },
+      {
+        name: 'description',
+        content: 'Bravo Marketing is a strategy-driven digital marketing agency helping businesses grow through branding, content, and performance marketing.',
       },
     ],
     links: [
